@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.1.0
+**2023-Dec-13**
+
+* Update Alias distributable files for the Alias Python Plug and Python API.
+
 # v1.0.2
 **2023-Oct-27**
 
