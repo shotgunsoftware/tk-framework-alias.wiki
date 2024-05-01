@@ -8,6 +8,14 @@ questions about a particular release, don't hesitate to contact our support team
 
 * Update Alias Python Plugin and API
 
+**Details**
+* Update Alias Plugin support for Alias 2025.0
+* Updates to Alias Python API:
+  * Pick nodes on layer has option to pick only top-level nodes
+  * Add functions for ungrouping nodes
+  * Add functions for curve creation
+  * Add functions for storing and retrieving file options
+
 # v1.3.0
 **2024-Mar-26**
 
