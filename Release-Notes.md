@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.4.1
+**2024-Jun-24**
+
+* Expose start up method and fix typo
+
+**Details**
+* Alias Engine requires start up method `ensure_python_c_extension_packages_installed` to run headless
+
 # v1.4.0
 **2024-May-1**
 
