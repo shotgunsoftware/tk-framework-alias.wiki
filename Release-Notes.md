@@ -3,6 +3,18 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.0.0
+**2024-Sep-10**
+
+* Performance updates and support Qt 6.5 and Python 3.11
+
+**Details**
+* Remove Alias 2022 support
+* Support Qt 6.5.x
+* Support Python 3.11.x
+* Add documentation including Alias Python API docs
+* Performance updates
+
 # v1.4.1
 **2024-Jun-24**
 
