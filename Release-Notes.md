@@ -9,6 +9,7 @@ questions about a particular release, don't hesitate to contact our support team
 * Performance updates and support Qt 6.5 and Python 3.11
 
 **Details**
+
 * Remove Alias 2022 support
 * Support Qt 6.5.x
 * Support Python 3.11.x
@@ -21,6 +22,7 @@ questions about a particular release, don't hesitate to contact our support team
 * Expose start up method and fix typo
 
 **Details**
+
 * Alias Engine requires start up method `ensure_python_c_extension_packages_installed` to run headless
 
 # v1.4.0
@@ -29,6 +31,7 @@ questions about a particular release, don't hesitate to contact our support team
 * Update Alias Python Plugin and API
 
 **Details**
+
 * Update Alias Plugin support for Alias 2025.0
 * Updates to Alias Python API:
   * Pick nodes on layer has option to pick only top-level nodes
