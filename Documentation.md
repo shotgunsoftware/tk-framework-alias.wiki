@@ -1,0 +1,1 @@
+For tk-framework-alias developer documentation, see [here](https://developers.shotgridsoftware.com/tk-framework-alias/index.html).
