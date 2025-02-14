@@ -6,6 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.1.2
 **2025-Feb-06**
 
+* Add Alias API async functionality
 * Removed Python 2 code.
 
 # v2.1.1
