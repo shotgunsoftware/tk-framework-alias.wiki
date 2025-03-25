@@ -4,11 +4,12 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v2.1.4
-**2025-Mar-18**
+**2025-Mar-25**
 
 * eventlet updated to 0.38.0 for python 3.7 requirements.
 * idna updated to 3.10 for python 3.7 requirements.
 * certifi updated to 2025.1.31.
+* typing-extensions package renamed.
 
 # v2.1.3
 **2025-Mar-07**
